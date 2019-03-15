@@ -1,0 +1,1 @@
+itms-services:///?action=download-manifest&url=https://gamehk.poketec.com/download/727/pocket_727.plist
